@@ -1,0 +1,30 @@
+{# templates/base.html.twig #}
+
+
+    
+        
+        {% block title %}E-Commerce{% endblock %}
+        
+        
+    
+    
+        
+            
+                
+                     E-Shop
+                
+                
+                    
+                         Panier
+                        {% set cartTotal = app.session.get('cart', [])|length %}
+                        {% if cartTotal > 0 %}
+                        
+                            {{ cartTotal }}
+                        
+                        {% endif %}
+                    
+                
+            
+        
+        
+        {% block body %}{% endblock %}
